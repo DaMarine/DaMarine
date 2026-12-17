@@ -1,33 +1,17 @@
 # Piers Williams
 
-Product Manager, formerly Senior Site Reliability Engineer, at Ping Identity.
-Lead DevOps Engineer at Aveni, and a software engineer at IBM.
+Product Manager at Ping Identity. Formerly a Senior Site Reliability Engineer here, Lead DevOps Engineer at Aveni, and Cloud Platform Software Engineer at IBM.
 
-## HuskSync
+### HuskSync
 
-Currently maintaining [HuskSync](https://github.com/WiIIiam278/HuskSync), an open-source plugin (~300 stars) that synchronises
-player data as they move between Minecraft servers, using Redis and a database of choice.
-I took over in June 2026 to get the plugin updated with some critical fixes, and have now shipped several releases and
-merged [50+ pull requests](https://github.com/WiIIiam278/HuskSync/pulls?q=is%3Apr+author%3ADaMarine+is%3Amerged).
-
-Most fixes are focused on data consistency: making sure data isn't lost or rolled back when
+Currently the maintainer for [HuskSync](https://github.com/WiIIiam278/HuskSync), a plugin to synchronise
+player data between Minecraft servers, using Redis and a database. Currently focused on data consistency, to making sure data isn't lost or rolled back when
 servers shut down, restart or race each other.
 
-- [#731](https://github.com/WiIIiam278/HuskSync/pull/731) Validate snapshot timestamps to prevent stale Redis writes
-- [#733](https://github.com/WiIIiam278/HuskSync/pull/733) Improve database saves for server shutdowns, restarts, and player rejoins
-- [#741](https://github.com/WiIIiam278/HuskSync/pull/741) Fix queued DISCONNECT saves lost during server shutdown
-- [#764](https://github.com/WiIIiam278/HuskSync/pull/764) Fix lockstep check-ins removing another server's checkout
-- [#775](https://github.com/WiIIiam278/HuskSync/pull/775) Fix late world saves overwriting disconnect saves
-
-## Also
-
-- [Slabserver](https://slabserver.org), a Minecraft community I've helped run since 2015. I write its plugins,
-  Discord bots, ops tooling, and website.
-- Several contributions to [DiscordSRV](https://github.com/DiscordSRV/DiscordSRV/pulls?q=is%3Apr+author%3ADaMarine)
-  and [Uniform](https://github.com/WiIIiam278/Uniform/pulls?q=is%3Apr+author%3ADaMarine).
-- [PolestarObserver](https://github.com/DaMarine/PolestarObserver) watches Polestar UK's used-car stock and
-  sends phone alerts for new cars, price drops and sales.
-- Several other (private, for now) projects...
+### Slabserver
+[Slabserver](https://slabserver.org), the Minecraft community I own and have helped run since 2015. I maintain its infrastructure, updates and our website at [slabserver.org](https://slabserver.org), as well as writing our Java plugins, Discord bots, internal ops tooling, monthly donation and transparency reports.
+### Also
+- Several other projects (private, for now - public ideas are too easily scraped!). Ask me about them in a chat sometime, and I'd love to tell you more.
 
 
 <p align="center">
