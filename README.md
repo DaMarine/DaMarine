@@ -10,8 +10,8 @@ servers shut down, restart or race each other.
 
 ### Slabserver
 [Slabserver](https://slabserver.org), the Minecraft community I own and have helped run since 2015. I maintain its infrastructure, updates and our website at [slabserver.org](https://slabserver.org), as well as writing our Java plugins, Discord bots, internal ops tooling, monthly donation and transparency reports.
-### Also
-- Several other projects (private, for now - public ideas are too easily scraped!). Ask me about them in a chat sometime, and I'd love to tell you more.
+### And...
+Several other projects (private, for now - public ideas are too easily scraped!). Ask me about them sometime, and I'd love to tell you more.
 
 
 <p align="center">
