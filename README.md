@@ -1,6 +1,4 @@
-# Piers Williams
-
-Product Manager at Ping Identity. Formerly a Senior Site Reliability Engineer here, Lead DevOps Engineer at Aveni, and Cloud Platform Software Engineer at IBM.
+Hey there! I'm a Product Manager (formerly Senior Site Reliability Engineer) at Ping Identity, previously a Lead DevOps Engineer at Aveni, and Cloud Platform Software Engineer at IBM.
 
 ### HuskSync
 
