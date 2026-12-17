@@ -2,8 +2,8 @@ Hey there! I'm a Product Manager (formerly Senior Site Reliability Engineer) at 
 
 ### HuskSync
 
-Currently the maintainer for [HuskSync](https://github.com/WiIIiam278/HuskSync), a plugin to synchronise
-player data between Minecraft servers, using Redis and a database. Currently focused on data consistency, to making sure data isn't lost or rolled back when
+Currently the maintainer for [HuskSync](https://github.com/WiIIiam278/HuskSync), a plugin to sync
+player data between Minecraft servers, using Redis and a database. Currently focused on data consistency, to ensure data isn't lost or rolled back when
 servers shut down, restart or race each other.
 
 ### Slabserver
